@@ -14,7 +14,7 @@ Mechanical and Smart Manufacturing Engineering student who got bored of just dra
 **Stack**
 `Python` `OpenCV` `MediaPipe` `NVIDIA Sionna` `SolidWorks` `C` `Java` `TypeScript` `React` `Supabase` `Arduino / ESP32`
 
-**Open to** Summer 2027 internships & research collabs in robotics, computer vision, AOI, or smart manufacturing.
+**Open to** Internships & research collabs in robotics, computer vision, AOI, or smart manufacturing.
 
 [LinkedIn](https://www.linkedin.com/in/shreeya-routray-969753268/) · [shinyb2007@gmail.com](mailto:shinyb2007@gmail.com)
 
