@@ -1,13 +1,24 @@
-I study **Mechanical & Smart Manufacturing Engineering** at VSSUT Burla and spend most of my time teaching hardware to see, think, and react—bridging CAD, embedded systems, computer vision, and full-stack software.
+### Shreeya Routray
+`VSSUT Burla` · `MSME` · `robotics × computer vision × industrial AI`
 
-**What I'm building**
-- **`wafer-surface-aoi`** — Automated Optical Inspection pipeline & SolidWorks inspection rig for substrate defect detection
-- **`6g-robotics-raytracing`** — GPU-accelerated 3.5 GHz vs. 28 GHz propagation and multipath simulations in NVIDIA Sionna RT
-- **`SmartForge-AI`** — Agentic fault-diagnosis engine for smart manufacturing, from edge telemetry to mitigation scripts
-- **`trade-journal`** — Full-stack trading discipline and analytics app (React, TypeScript, Supabase)
+Mechanical engineering student who got bored of just drawing parts and started writing the code that makes them **see, think, and react**. Somewhere between SolidWorks CAD, edge cameras, and shipping full-stack apps at 2 a.m.
 
-**Toolbox**
-`Python` · `OpenCV` · `MediaPipe` · `NVIDIA Sionna` · `SolidWorks` · `C` · `Java` · `TypeScript` · `React` · `Supabase` · `Arduino / ESP32`
+---
+
+**Currently shipping**
+- **`wafer-surface-aoi`** — teaching cameras to catch micro-defects faster than human eyes (OpenCV pipeline + SolidWorks rig)
+- **`6g-robotics-raytracing`** — bouncing 3.5 GHz & 28 GHz signals around 3D scenes in NVIDIA Sionna RT
+- **`SmartForge-AI`** — agentic fault diagnosis that reads factory telemetry, checks manuals, and writes the fix
+- **`trade-journal`** — clean, disciplined trading analytics & tilt alerts (React, TypeScript, Supabase)
+
+**Stack**
+`Python` `OpenCV` `MediaPipe` `NVIDIA Sionna` `SolidWorks` `C` `Java` `TypeScript` `React` `Supabase` `Arduino / ESP32`
+
+**Open to** Summer 2027 internships & research collabs in robotics, computer vision, AOI, or smart manufacturing.
+
+[LinkedIn](https://www.linkedin.com/in/shreeya-routray-969753268/) · [shinyb2007@gmail.com](mailto:shinyb2007@gmail.com)
+
+---
 
 <h2 align="center">📈 Contribution Graph</h2>
 
