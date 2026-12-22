@@ -1,7 +1,7 @@
 ### Shreeya Routray
 `VSSUT Burla` · `MSME` · `robotics × computer vision × industrial AI`
 
-Mechanical engineering student who got bored of just drawing parts and started writing the code that makes them **see, think, and react**. Somewhere between SolidWorks CAD, edge cameras, and shipping full-stack apps at 2 a.m.
+Mechanical and Smart Manufacturing Engineering student who got bored of just drawing parts and started writing the code that makes them **see, think, and react**. Somewhere between SolidWorks CAD, edge cameras, and shipping full-stack apps at 2 a.m.
 
 ---
 
